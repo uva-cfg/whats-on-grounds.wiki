@@ -1,0 +1,1 @@
+This wiki will contain internal resources for the whole group.
